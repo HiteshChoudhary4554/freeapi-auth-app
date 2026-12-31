@@ -2,6 +2,10 @@
 
 A React app that connects to FreeAPI for user authentication.
 
+## Live Link
+
+https://freeapi-auth-app-orpin.vercel.app
+
 ## Tech stack
 
 React 19, Vite, TanStack Router, React Hook Form, Fetch API
@@ -26,12 +30,7 @@ React 19, Vite, TanStack Router, React Hook Form, Fetch API
 You need Node.js 22.13+.
 
 ```bash
-git clone https://github.com/HiteshChoudhary4554/Free-API-Build-Authentication-App.git
+git clone [https://github.com/HiteshChoudhary4554/Free-API-Build-Authentication-App.git](https://github.com/HiteshChoudhary4554/Free-API-Build-Authentication-App.git)
 cd Free-API-Build-Authentication-App
 npm install
 npm run dev
-```
-
-Open http://localhost:5173
-
-Note: in development, Vite proxies `/api` to the FreeAPI server set in `vite.config.js`.
